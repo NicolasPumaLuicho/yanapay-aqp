@@ -1,0 +1,116 @@
+<resources>
+    <string name="widget_descripcion">Arequipa markana jichhüru chiqapa</string>
+
+    <string name="nav_home">Qalltaña</string>
+    <string name="nav_explore">Uñakipaña</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_favorites">Munatäwinaka</string>
+
+    <string name="home_greeting_morning">Kamisaraki</string>
+    <string name="home_greeting_afternoon">Kamisaraki</string>
+    <string name="home_greeting_evening">Kamisaraki</string>
+    <string name="home_tagline">Arequipa: sillar qala, Misti qullu</string>
+    <string name="home_place_of_day">Jichhüru chiqapa</string>
+    <string name="home_see_all">Taqi uñakipaña</string>
+    <string name="home_categories">Categoríanaka</string>
+    <string name="home_featured">Jani armasiri</string>
+    <string name="home_route_title">Thakhixa</string>
+    <string name="home_route_text">Thakhimax askicham, munasïmä ukhama</string>
+    <string name="home_route_cta">Thakhixa uñakipaña</string>
+
+    <string name="explore_title">Uñakipaña</string>
+    <string name="explore_search_hint">Markanaka, barriónaka jan ukax manq\'anaka thaqhaña</string>
+    <string name="places_one">%1$d chiqa</string>
+    <string name="places_many">%1$d chiqanaka</string>
+    <string name="explore_empty_title">Jani jikxatati</string>
+    <string name="explore_empty_text">Yaqha aru jan ukax filtro mayjt\'ayam.</string>
+
+    <string name="cat_all">Taqpacha</string>
+    <string name="cat_history">Nayra sarnaqäwi</string>
+    <string name="cat_museums">Museonaka</string>
+    <string name="cat_viewpoints">Uñjaña</string>
+    <string name="cat_nature">Sallqa</string>
+    <string name="cat_adventure">Aventura</string>
+    <string name="cat_food">Manq\'aña</string>
+
+    <string name="detail_about">Aka chiqatxa</string>
+    <string name="detail_history">Nayra sarnaqäwi</string>
+    <string name="detail_tips">Saraqir yatiyäwi</string>
+    <string name="detail_add_route">Thakhixaru yapxataña</string>
+    <string name="detail_added_route">Thakhixankiwa</string>
+    <string name="detail_get_directions">Kunjams ch\'amaña</string>
+    <string name="detail_duration">Pacha</string>
+    <string name="detail_price">Chanini</string>
+    <string name="detail_best_time">Suma pacha</string>
+    <string name="detail_category">Kasta</string>
+    <string name="detail_favorite_add">Munatäwir imaña</string>
+    <string name="detail_favorite_remove">Munatäwit apaqaña</string>
+    <string name="detail_open">Uñjaña</string>
+    <string name="detail_map">Kawkhansa</string>
+
+    <string name="favorites_title">Munatäwinaka</string>
+    <string name="favorites_empty_title">Jani kuna imkta</string>
+    <string name="favorites_empty_text">Kunas jan ukax chuyman ll\'iphiñam, akan ikirañataki.</string>
+    <string name="favorites_explore_cta">Chiqanaka uñakipaña</string>
+    <string name="favorites_remove">Apaqaña</string>
+
+    <string name="route_title">Thakhixa</string>
+    <string name="route_empty_title">Thakhimax q\'ara</string>
+    <string name="route_empty_text">Sapa chiqat thakhixaru yapxatam.</string>
+    <string name="route_total">Pacha: %1$s</string>
+    <string name="route_clear">Thakhi q\'araña</string>
+    <string name="route_clear_text">Taqi chiqanaka thakhixamata apaqatäni.</string>
+    <string name="route_add_hint">Chiqanaka yapxataña</string>
+
+    <string name="settings_title">Askichaña</string>
+    <string name="settings_language">Aru</string>
+    <string name="settings_theme">Sami</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Qhana</string>
+    <string name="settings_theme_dark">Ch\'amaka</string>
+    <string name="settings_credits">Fotot yuspägäwi</string>
+    <string name="settings_about">Yanapay AQP tuqita</string>
+    <string name="settings_about_text">Arequipa marka pusiri: mapa, munatäwinaka, jichhüru thakhi. Jetpack Compose ukan lurata.</string>
+
+    <string name="splash_tagline">Arequipa amparamanxa</string>
+    <string name="common_minutes">%1$d min</string>
+    <string name="common_hours">%1$d h</string>
+    <string name="common_hours_minutes">%1$d h %2$d min</string>
+    <string name="common_free">Inaki</string>
+    <string name="common_back">Kutt\'aña</string>
+    <string name="map_title">Mapa</string>
+    <string name="common_open_map">Mapa jist\'araña</string>
+    <string name="map_hint">Mä pin ll\'iphiñam, chiqa uñjañataki</string>
+    <string name="credits_title">Yuspägäwi</string>
+    <string name="credits_text">Fotot Wikimedia Commons tuqita. CC BY-SA lisinsa, dominio público. Qillqatampi README ukan. Mapa: © OpenStreetMap contributors.</string>
+
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_qu">Runasimi</string>
+    <string name="lang_ay">Aymar aru</string>
+
+    <string name="widget_title">Jichhüru chiqapa</string>
+    <string name="widget_hint">Arequipa uñakipam</string>
+
+    <string name="nav_assistant">Yanapt\'iri</string>
+    <string name="assistant_title">Yanapay Yanapt\'iri</string>
+    <string name="assistant_subtitle">IA thakhit puriri</string>
+    <string name="assistant_greeting">Kamisaki! Yanapay thakhiwa. Arequipa ukxar ukhamakipuniwa, jisk\'a pachanakxataki, ukat mä thakhini lurañ tukuyañ.</string>
+    <string name="assistant_input_hint">Jutiri yatiña…</string>
+    <string name="assistant_send">Apuña</string>
+    <string name="assistant_suggestion_1">Media día lurasiña: ¿kuna?</string>
+    <string name="assistant_suggestion_2">¿Kunatakix qhaqhanaka inakiwa?</string>
+    <string name="assistant_suggestion_3">Mä thakhini luraña</string>
+    <string name="assistant_thinking">Yatxptwa…</string>
+    <string name="assistant_error_key">IA sutini qa-mistuni. Luririri jutiri yatiña.</string>
+    <string name="assistant_error_network">IA servicio ukampi mayicht\'kamäwa. Interneti akapachwa.</string>
+    <string name="assistant_error_server">IA servicio jan kut\'ñamawa. Aka taypi yanapt\'a.</string>
+    <string name="assistant_error_empty">IA jan kut\'ñamawa. Aka taypi yanapt\'a.</string>
+    <string name="assistant_retry">Mayampi</string>
+    <string name="assistant_add_route">Thakhini yapxataña</string>
+    <string name="assistant_in_route">Thakhinañawa</string>
+    <string name="route_summary_button">IA sami</string>
+    <string name="route_summary_title">IA thakhi</string>
+    <string name="route_summary_loading">Thakhini luraskta…</string>
+    <string name="common_close">Ist\'aña</string>
+</resources>

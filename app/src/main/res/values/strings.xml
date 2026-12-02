@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Yanapay AQP</string>
+    <string name="widget_descripcion">Lugar del día en Arequipa</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_favorites">Favoritos</string>
+
+    <string name="home_greeting_morning">Buenos días</string>
+    <string name="home_greeting_afternoon">Buenas tardes</string>
+    <string name="home_greeting_evening">Buenas noches</string>
+    <string name="home_tagline">Arequipa, ciudad del sillar y el Misti</string>
+    <string name="home_place_of_day">Lugar del día</string>
+    <string name="home_see_all">Ver todo</string>
+    <string name="home_categories">Categorías</string>
+    <string name="home_featured">Imprescindibles</string>
+    <string name="home_route_title">Mi ruta</string>
+    <string name="home_route_text">Arma tu recorrido y ordénalo a tu ritmo</string>
+    <string name="home_route_cta">Ver mi ruta</string>
+
+    <string name="explore_title">Explorar</string>
+    <string name="explore_search_hint">Buscar lugares, barrios o sabores</string>
+    <string name="places_one">%1$d lugar</string>
+    <string name="places_many">%1$d lugares</string>
+    <string name="explore_empty_title">Sin resultados</string>
+    <string name="explore_empty_text">Prueba con otra palabra o cambia el filtro.</string>
+
+    <string name="cat_all">Todos</string>
+    <string name="cat_history">Historia</string>
+    <string name="cat_museums">Museos</string>
+    <string name="cat_viewpoints">Miradores</string>
+    <string name="cat_nature">Naturaleza</string>
+    <string name="cat_adventure">Aventura</string>
+    <string name="cat_food">Gastronomía</string>
+
+    <string name="detail_about">Sobre el lugar</string>
+    <string name="detail_history">Historia</string>
+    <string name="detail_tips">Tips del viajero</string>
+    <string name="detail_add_route">Agregar a mi ruta</string>
+    <string name="detail_added_route">En mi ruta</string>
+    <string name="detail_get_directions">Cómo llegar</string>
+    <string name="detail_duration">Duración</string>
+    <string name="detail_price">Entrada</string>
+    <string name="detail_best_time">Mejor hora</string>
+    <string name="detail_category">Categoría</string>
+    <string name="detail_favorite_add">Guardar en favoritos</string>
+    <string name="detail_favorite_remove">Quitar de favoritos</string>
+    <string name="detail_open">Ver detalle</string>
+    <string name="detail_map">Ubicación</string>
+
+    <string name="favorites_title">Favoritos</string>
+    <string name="favorites_empty_title">Aún no guardas lugares</string>
+    <string name="favorites_empty_text">Toca el corazón en cualquier lugar para tenerlo aquí.</string>
+    <string name="favorites_explore_cta">Explorar lugares</string>
+    <string name="favorites_remove">Quitar</string>
+
+    <string name="route_title">Mi ruta</string>
+    <string name="route_empty_title">Tu ruta está vacía</string>
+    <string name="route_empty_text">Agrega lugares desde el detalle de cada atractivo.</string>
+    <string name="route_total">Duración estimada: %1$s</string>
+    <string name="route_clear">Vaciar ruta</string>
+    <string name="route_clear_text">Se quitarán todos los lugares de tu ruta.</string>
+    <string name="route_add_hint">Agregar lugares</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_credits">Créditos de fotos</string>
+    <string name="settings_about">Sobre Yanapay AQP</string>
+    <string name="settings_about_text">Guía turística de Arequipa con mapa, favoritos y ruta del día. Hecha con Jetpack Compose.</string>
+
+    <string name="splash_tagline">Arequipa en tus manos</string>
+    <string name="common_minutes">%1$d min</string>
+    <string name="common_hours">%1$d h</string>
+    <string name="common_hours_minutes">%1$d h %2$d min</string>
+    <string name="common_free">Gratis</string>
+    <string name="common_back">Volver</string>
+    <string name="map_title">Mapa</string>
+    <string name="common_open_map">Abrir mapa</string>
+    <string name="map_hint">Toca un pin para ver el lugar</string>
+    <string name="credits_title">Créditos</string>
+    <string name="credits_text">Fotografías de Wikimedia Commons con licencias CC BY-SA y dominio público. La autoría detallada está en el README del proyecto. Mapa: © OpenStreetMap contributors.</string>
+
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_qu">Runasimi</string>
+    <string name="lang_ay">Aymar aru</string>
+
+    <string name="widget_title">Lugar del día</string>
+    <string name="widget_hint">Toca para explorar Arequipa</string>
+
+    <string name="nav_assistant">Asistente</string>
+    <string name="assistant_title">Asistente Yanapay</string>
+    <string name="assistant_subtitle">Tu guía turístico con IA</string>
+    <string name="assistant_greeting">¡Hola! Soy el guía de Yanapay. Pregúntame qué visitar en Arequipa, cuánto tiempo necesitas en cada lugar o pídeme ideas para tu ruta.</string>
+    <string name="assistant_input_hint">Pregúntale algo…</string>
+    <string name="assistant_send">Enviar</string>
+    <string name="assistant_suggestion_1">¿Qué visito si tengo solo media día?</string>
+    <string name="assistant_suggestion_2">¿Qué miradores son gratis?</string>
+    <string name="assistant_suggestion_3">Arma mi ruta ideal de un día</string>
+    <string name="assistant_thinking">Pensando…</string>
+    <string name="assistant_error_key">La clave de IA no está configurada. Pide al desarrollador revisar local.properties.</string>
+    <string name="assistant_error_network">Sin conexión con el servicio de IA. Revisa tu internet.</string>
+    <string name="assistant_error_server">El servicio de IA no respondió bien. Intenta otra vez.</string>
+    <string name="assistant_error_empty">La IA no devolvió respuesta. Intenta otra vez.</string>
+    <string name="assistant_retry">Reintentar</string>
+    <string name="assistant_add_route">Añadir a ruta</string>
+    <string name="assistant_in_route">En tu ruta</string>
+    <string name="route_summary_button">Resumen IA</string>
+    <string name="route_summary_title">Itinerario con IA</string>
+    <string name="route_summary_loading">Armando tu itinerario…</string>
+    <string name="common_close">Cerrar</string>
+</resources>

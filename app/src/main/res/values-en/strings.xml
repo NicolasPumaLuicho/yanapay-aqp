@@ -1,0 +1,116 @@
+<resources>
+    <string name="widget_descripcion">Place of the day in Arequipa</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_tagline">Arequipa, city of sillar stone and the Misti</string>
+    <string name="home_place_of_day">Place of the day</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_categories">Categories</string>
+    <string name="home_featured">Must-see</string>
+    <string name="home_route_title">My route</string>
+    <string name="home_route_text">Build your walk and order it at your own pace</string>
+    <string name="home_route_cta">View my route</string>
+
+    <string name="explore_title">Explore</string>
+    <string name="explore_search_hint">Search places, neighborhoods or flavors</string>
+    <string name="places_one">%1$d place</string>
+    <string name="places_many">%1$d places</string>
+    <string name="explore_empty_title">No results</string>
+    <string name="explore_empty_text">Try another word or change the filter.</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_history">History</string>
+    <string name="cat_museums">Museums</string>
+    <string name="cat_viewpoints">Viewpoints</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_adventure">Adventure</string>
+    <string name="cat_food">Food</string>
+
+    <string name="detail_about">About this place</string>
+    <string name="detail_history">History</string>
+    <string name="detail_tips">Traveler tips</string>
+    <string name="detail_add_route">Add to my route</string>
+    <string name="detail_added_route">In my route</string>
+    <string name="detail_get_directions">Get directions</string>
+    <string name="detail_duration">Duration</string>
+    <string name="detail_price">Entry</string>
+    <string name="detail_best_time">Best time</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_favorite_add">Save to favorites</string>
+    <string name="detail_favorite_remove">Remove from favorites</string>
+    <string name="detail_open">View details</string>
+    <string name="detail_map">Location</string>
+
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty_title">No saved places yet</string>
+    <string name="favorites_empty_text">Tap the heart on any place to keep it here.</string>
+    <string name="favorites_explore_cta">Explore places</string>
+    <string name="favorites_remove">Remove</string>
+
+    <string name="route_title">My route</string>
+    <string name="route_empty_title">Your route is empty</string>
+    <string name="route_empty_text">Add places from each attraction\'s detail page.</string>
+    <string name="route_total">Estimated time: %1$s</string>
+    <string name="route_clear">Clear route</string>
+    <string name="route_clear_text">All places will be removed from your route.</string>
+    <string name="route_add_hint">Add places</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_credits">Photo credits</string>
+    <string name="settings_about">About Yanapay AQP</string>
+    <string name="settings_about_text">Arequipa travel guide with a map, favorites and a daily route. Built with Jetpack Compose.</string>
+
+    <string name="splash_tagline">Arequipa in your hands</string>
+    <string name="common_minutes">%1$d min</string>
+    <string name="common_hours">%1$d h</string>
+    <string name="common_hours_minutes">%1$d h %2$d min</string>
+    <string name="common_free">Free</string>
+    <string name="common_back">Back</string>
+    <string name="map_title">Map</string>
+    <string name="common_open_map">Open map</string>
+    <string name="map_hint">Tap a pin to see the place</string>
+    <string name="credits_title">Credits</string>
+    <string name="credits_text">Photos from Wikimedia Commons under CC BY-SA licenses and public domain. Full attribution is in the project README. Map: © OpenStreetMap contributors.</string>
+
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_qu">Runasimi</string>
+    <string name="lang_ay">Aymar aru</string>
+
+    <string name="widget_title">Place of the day</string>
+    <string name="widget_hint">Tap to explore Arequipa</string>
+
+    <string name="nav_assistant">Assistant</string>
+    <string name="assistant_title">Yanapay Assistant</string>
+    <string name="assistant_subtitle">Your AI tour guide</string>
+    <string name="assistant_greeting">Hi! I am the Yanapay guide. Ask me what to visit in Arequipa, how long you need at each place, or ask for ideas for your route.</string>
+    <string name="assistant_input_hint">Ask me something…</string>
+    <string name="assistant_send">Send</string>
+    <string name="assistant_suggestion_1">What can I visit in half a day?</string>
+    <string name="assistant_suggestion_2">Which viewpoints are free?</string>
+    <string name="assistant_suggestion_3">Build my ideal one-day route</string>
+    <string name="assistant_thinking">Thinking…</string>
+    <string name="assistant_error_key">The AI key is not configured. Ask the developer to check local.properties.</string>
+    <string name="assistant_error_network">No connection to the AI service. Check your internet.</string>
+    <string name="assistant_error_server">The AI service did not respond well. Try again.</string>
+    <string name="assistant_error_empty">The AI returned no answer. Try again.</string>
+    <string name="assistant_retry">Retry</string>
+    <string name="assistant_add_route">Add to route</string>
+    <string name="assistant_in_route">In your route</string>
+    <string name="route_summary_button">AI summary</string>
+    <string name="route_summary_title">AI itinerary</string>
+    <string name="route_summary_loading">Building your itinerary…</string>
+    <string name="common_close">Close</string>
+</resources>

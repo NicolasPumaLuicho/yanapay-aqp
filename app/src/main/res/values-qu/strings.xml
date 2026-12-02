@@ -1,0 +1,116 @@
+<resources>
+    <string name="widget_descripcion">Arequipapi p\'unchawpa kitin</string>
+
+    <string name="nav_home">Qallariy</string>
+    <string name="nav_explore">Maskay</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_favorites">Munakusqakuna</string>
+
+    <string name="home_greeting_morning">Allin p\'unchaw</string>
+    <string name="home_greeting_afternoon">Allin chawpi p\'unchaw</string>
+    <string name="home_greeting_evening">Allin tuta</string>
+    <string name="home_tagline">Arequipa: sillar rumi, Misti urqu</string>
+    <string name="home_place_of_day">P\'unchawpa kitin</string>
+    <string name="home_see_all">Llapan qhaway</string>
+    <string name="home_categories">Categoríakuna</string>
+    <string name="home_featured">Riqsinapaq</string>
+    <string name="home_route_title">Ñanniy</string>
+    <string name="home_route_text">Ñanniykita allichay, munasqaykiman hina</string>
+    <string name="home_route_cta">Ñanniyta qhaway</string>
+
+    <string name="explore_title">Maskay</string>
+    <string name="explore_search_hint">Kitikunata, barriokunata utaq mikhuyta maskay</string>
+    <string name="places_one">%1$d kiti</string>
+    <string name="places_many">%1$d kitikuna</string>
+    <string name="explore_empty_title">Mana tarisqachu</string>
+    <string name="explore_empty_text">Huk simiwan maskay utaq filtrota hukchay.</string>
+
+    <string name="cat_all">Llapan</string>
+    <string name="cat_history">Ñawpaq kawsay</string>
+    <string name="cat_museums">Museokuna</string>
+    <string name="cat_viewpoints">Qhawana</string>
+    <string name="cat_nature">Sallqa</string>
+    <string name="cat_adventure">Aventura</string>
+    <string name="cat_food">Mikhuy</string>
+
+    <string name="detail_about">Kay kitinmanta</string>
+    <string name="detail_history">Ñawpaq kawsay</string>
+    <string name="detail_tips">Purikuqpa yuyaynin</string>
+    <string name="detail_add_route">Ñanniykiman yapay</string>
+    <string name="detail_added_route">Ñanniykipin</string>
+    <string name="detail_get_directions">Imayna chayanapaq</string>
+    <string name="detail_duration">Pacha</string>
+    <string name="detail_price">Chanin</string>
+    <string name="detail_best_time">Allin pacha</string>
+    <string name="detail_category">Rikch\'a</string>
+    <string name="detail_favorite_add">Munakusqaman waqaychay</string>
+    <string name="detail_favorite_remove">Munakusqamanta qichuy</string>
+    <string name="detail_open">Qhaway</string>
+    <string name="detail_map">Maypi kasqan</string>
+
+    <string name="favorites_title">Munakusqakuna</string>
+    <string name="favorites_empty_title">Manaraq imatapas waqaychankichu</string>
+    <string name="favorites_empty_text">Maypi kaptinpas sonqochakunata ñit\'iy, kaypi kananpaq.</string>
+    <string name="favorites_explore_cta">Kitikunata maskay</string>
+    <string name="favorites_remove">Qichuy</string>
+
+    <string name="route_title">Ñanniy</string>
+    <string name="route_empty_title">Ñanniyki ch\'usaqmi</string>
+    <string name="route_empty_text">Sapa kitinmanta ñanniykiman yapay.</string>
+    <string name="route_total">Pacha: %1$s</string>
+    <string name="route_clear">Ñanta ch\'usaqyachiy</string>
+    <string name="route_clear_text">Llapa kitikuna ñanniykimanta qichusqa kanqa.</string>
+    <string name="route_add_hint">Kitikunata yapay</string>
+
+    <string name="settings_title">Allichay</string>
+    <string name="settings_language">Simi</string>
+    <string name="settings_theme">Rikch\'ay</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">K\'anchaq</string>
+    <string name="settings_theme_dark">Tuta</string>
+    <string name="settings_credits">Fotokunamanta yupaychay</string>
+    <string name="settings_about">Yanapay AQPmanta</string>
+    <string name="settings_about_text">Arequipa kitimanta pusaq: mapa, munakusqakuna, p\'unchawpa ñan. Jetpack Composewan rurasqa.</string>
+
+    <string name="splash_tagline">Arequipa makiykipi</string>
+    <string name="common_minutes">%1$d min</string>
+    <string name="common_hours">%1$d h</string>
+    <string name="common_hours_minutes">%1$d h %2$d min</string>
+    <string name="common_free">Mana qullqiyoq</string>
+    <string name="common_back">Kutiy</string>
+    <string name="map_title">Mapa</string>
+    <string name="common_open_map">Mapata kichay</string>
+    <string name="map_hint">Huk pin ñit\'iy, kitita qhawanapaq</string>
+    <string name="credits_title">Yupaychay</string>
+    <string name="credits_text">Fotokuna Wikimedia Commonsmanta. CC BY-SA lisencia, dominio público. Sut\'ikuna READMEpi. Mapa: © OpenStreetMap contributors.</string>
+
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_qu">Runasimi</string>
+    <string name="lang_ay">Aymar aru</string>
+
+    <string name="widget_title">P\'unchawpa kitin</string>
+    <string name="widget_hint">Arequipata maskay</string>
+
+    <string name="nav_assistant">Yanapaq</string>
+    <string name="assistant_title">Yanapay Yanapaq</string>
+    <string name="assistant_subtitle">IA yaçhaq puriq</string>
+    <string name="assistant_greeting">Allillanchu! Yanapaypa yanapaqniymi kani. Tapuway Arequipapi mayqinkunata puriy, mayqin pachapi, utaq ñokipa ñanpaq yuyachiwanki.</string>
+    <string name="assistant_input_hint">Tapukuy…</string>
+    <string name="assistant_send">Kachay</string>
+    <string name="assistant_suggestion_1">Media día llamk\'ana: ¿imata puriy?</string>
+    <string name="assistant_suggestion_2">¿Mayqin q\'aqakuna mana qullqiyoq?</string>
+    <string name="assistant_suggestion_3">Ch\'usaq ñanta ruway</string>
+    <string name="assistant_thinking">Yuyachkani…</string>
+    <string name="assistant_error_key">IA q\'illqa manaraq churasqa. Ruruchiqta tapukuy.</string>
+    <string name="assistant_error_network">IA servicewan mana tupaykuchu. Internetniyki qhaway.</string>
+    <string name="assistant_error_server">IA servico mana kutichirqo. Chaymanta yanapakuy.</string>
+    <string name="assistant_error_empty">IA manam kutichirqo. Chaymanta yanapakuy.</string>
+    <string name="assistant_retry">Chaymanta</string>
+    <string name="assistant_add_route">Ñanman yapay</string>
+    <string name="assistant_in_route">Ñanpiña</string>
+    <string name="route_summary_button">IA qatiq</string>
+    <string name="route_summary_title">IA ñan</string>
+    <string name="route_summary_loading">Ñanpaq qatispa…</string>
+    <string name="common_close">Wichq\'ay</string>
+</resources>
