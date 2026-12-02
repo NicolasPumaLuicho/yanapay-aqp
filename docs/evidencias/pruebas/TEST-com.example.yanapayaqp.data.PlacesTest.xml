@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.yanapayaqp.data.PlacesTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:43:48.994Z" hostname="NICKOLA" time="0.054">
+  <properties/>
+  <testcase name="catalog_durationsAndCoordinatesAreSane" classname="com.example.yanapayaqp.data.PlacesTest" time="0.011"/>
+  <testcase name="placeOfDay_isDeterministicForDate" classname="com.example.yanapayaqp.data.PlacesTest" time="0.002"/>
+  <testcase name="catalog_hasFourteenPlaces" classname="com.example.yanapayaqp.data.PlacesTest" time="0.001"/>
+  <testcase name="search_unrelatedWordReturnsNothing" classname="com.example.yanapayaqp.data.PlacesTest" time="0.022"/>
+  <testcase name="search_matchesAnyLanguageTagline" classname="com.example.yanapayaqp.data.PlacesTest" time="0.003"/>
+  <testcase name="ofIDs_keepsOrderAndSkipsUnknown" classname="com.example.yanapayaqp.data.PlacesTest" time="0.002"/>
+  <testcase name="totalMinutes_sumsSelectedPlaces" classname="com.example.yanapayaqp.data.PlacesTest" time="0.001"/>
+  <testcase name="catalog_allTranslationsAreFilled" classname="com.example.yanapayaqp.data.PlacesTest" time="0.0"/>
+  <testcase name="catalog_idsAreUnique" classname="com.example.yanapayaqp.data.PlacesTest" time="0.001"/>
+  <testcase name="search_emptyOrBlankReturnsNothing" classname="com.example.yanapayaqp.data.PlacesTest" time="0.001"/>
+  <testcase name="everyCategoryHasAtLeastOnePlace" classname="com.example.yanapayaqp.data.PlacesTest" time="0.0"/>
+  <testcase name="placeOfDay_cyclesThroughWholeCatalog" classname="com.example.yanapayaqp.data.PlacesTest" time="0.002"/>
+  <testcase name="search_isCaseAndAccentInsensitive" classname="com.example.yanapayaqp.data.PlacesTest" time="0.003"/>
+  <testcase name="placeOfDay_isAlwaysInCatalog" classname="com.example.yanapayaqp.data.PlacesTest" time="0.0"/>
+  <testcase name="find_returnsPlaceById" classname="com.example.yanapayaqp.data.PlacesTest" time="0.0"/>
+  <testcase name="ofCategory_filtersAndNullReturnsAll" classname="com.example.yanapayaqp.data.PlacesTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

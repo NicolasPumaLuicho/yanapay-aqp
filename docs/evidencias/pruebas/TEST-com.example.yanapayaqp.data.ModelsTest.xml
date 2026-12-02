@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.yanapayaqp.data.ModelsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-27T21:43:48.967Z" hostname="NICKOLA" time="0.024">
+  <properties/>
+  <testcase name="lText_allListsFourLanguagesInOrder" classname="com.example.yanapayaqp.data.ModelsTest" time="0.013"/>
+  <testcase name="lang_fromTagMapsKnownTags" classname="com.example.yanapayaqp.data.ModelsTest" time="0.001"/>
+  <testcase name="lang_fromTagFallsBackToSpanish" classname="com.example.yanapayaqp.data.ModelsTest" time="0.0"/>
+  <testcase name="lText_getReturnsPerLanguageValue" classname="com.example.yanapayaqp.data.ModelsTest" time="0.0"/>
+  <testcase name="themeMode_fromValueMapsKnownValues" classname="com.example.yanapayaqp.data.ModelsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
